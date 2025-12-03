@@ -3,6 +3,9 @@ KursRepository zu Kurs PowerShell - Grundkurs automatisierte Administration der 
 
 [Kursblatt](https://ppedv.de/schulung/kurse/PowershellAdministrationWindowslWMIActiveDirectoryIIS7cmdletspipelinesPs1Skripte?affid=PNXYL)
 
+Als nächstes empfehlen wir den Kurs PowerShell - Fortgeschrittene Administration der ppedv AG
+[Kursblatt ](https://ppedv.de/schulung/kurse/PowerShellCorecmdletScriptlernenFortgeschrittenWorkflowProgrammierungSeminarTraining?affid=PNXYL)
+
 ### Agenda:
 - Einführung
     - PowerShell Versionen
@@ -46,3 +49,10 @@ KursRepository zu Kurs PowerShell - Grundkurs automatisierte Administration der 
 - Filtern
 - Aufzählen
 - Schleifen
+- Verzweigung
+- Pipeline2
+- Variablen2
+- Skriptsicherheit
+- Scripting
+    - Parameter
+    - Comment Based Help
